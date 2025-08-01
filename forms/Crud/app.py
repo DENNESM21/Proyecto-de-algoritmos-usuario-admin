@@ -35,14 +35,6 @@ class NodoHabilidad:
         self.left = None
         self.right = None
 
-def crear_arbol_habilidades():
-    root = NodoHabilidad("Ataque rápido", randint(5,10))
-    root.left = NodoHabilidad("Golpe fuerte", randint(5,10))
-    root.right = NodoHabilidad("Esquiva veloz", randint(5,10))
-    root.left.left = NodoHabilidad("Barrido bajo", randint(5,10))
-    root.right.right = NodoHabilidad("Bloqueo alto", randint(5,10))
-    return root
-
 def suma_habilidades(nodo):
     if nodo is None:
         return 0
@@ -291,6 +283,9 @@ class CrudAdmin:
         self.load_data()
         self.build_admin()
         self._populate_treeview()
+    
+
+        
 
     def load_data(self):
         self.ninjas = cargar_ninjas(RUTA_NINJAS)
@@ -306,7 +301,7 @@ class CrudAdmin:
         changed = False
         for n in self.ninjas:
             if n.nombre not in self.arboles:
-                self.arboles[n.nombre] = crear_arbol_habilidades()
+                self.arboles[n.nombre] = crear_arbol_habilidades_interactivo()
                 changed = True
         if changed:
             guardar_todos_los_arboles(self.arboles)
@@ -328,6 +323,8 @@ class CrudAdmin:
         ttk.Button(botones, text="Refrescar", command=self._populate_treeview).pack(side="left", padx=2)
         ttk.Button(botones, text="Guardar", command=self.guardar_todo).pack(side="left", padx=2)
         ttk.Button(botones, text="Salir", command=self.root.destroy).pack(side="right", padx=2)
+        ttk.Button(botones, text="Eliminar Ninja", command=self.eliminar_ninja).pack(side="left", padx=2)
+        
 
         cols = ("Nombre", "Fuerza", "Agilidad", "Resistencia", "Estilo", "Puntos", "Total")
         self.tree = ttk.Treeview(frame, columns=cols, show="headings", height=10)
@@ -352,6 +349,23 @@ class CrudAdmin:
             ))
         self.log.insert("end", f"Se listaron {len(self.ninjas)} ninjas.\n")
         self.log.see("end")
+
+    def eliminar_ninja(self):
+        item = self.tree.selection()
+        if not item:
+            messagebox.showwarning("Atención", "Seleccione un ninja para eliminar.")
+            return
+        vals = self.tree.item(item, "values")
+        nombre = vals[0]
+        for n in self.ninjas:
+            if n.nombre == nombre:
+                self.ninjas.remove(n)
+                del self.arboles[nombre]
+                self._populate_treeview()
+                self.log.insert("end", f"Ninja '{nombre}' eliminado.\n")
+                self.log.see("end")
+                return
+        messagebox.showerror("Error", f"No se encontró ninja con nombre '{nombre}'.")
 
     def agregar_ninja(self):
         dialog = tk.Toplevel(self.root)
@@ -389,7 +403,12 @@ class CrudAdmin:
             completar_atributos_faltantes(ninja)
             self.ninjas.append(ninja)
             if ninja.nombre not in self.arboles:
-                self.arboles[ninja.nombre] = crear_arbol_habilidades()
+              arbol = self.crear_arbol_habilidades_interactivo()
+              if arbol:
+                 self.arboles[ninja.nombre] = arbol
+              else:
+                  self.log.insert("end", f"No se pudo crear árbol para {ninja.nombre}.\n")
+
             self._populate_treeview()
             self.log.insert("end", f"Se agregó ninja {nombre}.\n")
             self.log.see("end")
@@ -446,6 +465,39 @@ class CrudAdmin:
                         f"Total stats: {total}")
                 messagebox.showinfo("Detalle del Ninja", info)
                 break
+    def crear_arbol_habilidades_interactivo(self):
+        dialog = tk.Toplevel(self.root)
+        dialog.title("Árbol de Habilidades")
+        etiquetas = ["Raíz", "Izquierda", "Derecha", "Izq. Izq.", "Der. Der."]
+        entradas = []
+
+        for i, etiqueta in enumerate(etiquetas):
+            ttk.Label(dialog, text=f"{etiqueta} - Nombre:").grid(row=i, column=0)
+            nombre = tk.StringVar()
+            ttk.Entry(dialog, textvariable=nombre).grid(row=i, column=1)
+
+            ttk.Label(dialog, text="Puntos:").grid(row=i, column=2)
+            puntos = tk.StringVar()
+            ttk.Entry(dialog, textvariable=puntos).grid(row=i, column=3)
+
+            entradas.append((nombre, puntos))
+
+        def construir():
+            try:
+                nodos = [NodoHabilidad(n.get() or "Habilidad", int(p.get() or 5)) for n, p in entradas]
+                root = nodos[0]
+                root.left = nodos[1]
+                root.right = nodos[2]
+                root.left.left = nodos[3]
+                root.right.right = nodos[4]
+                dialog.destroy()
+                self._arbol_creado = root
+            except:
+                messagebox.showerror("Error", "Datos inválidos")
+
+        ttk.Button(dialog, text="Crear", command=construir).grid(row=6, column=0, columnspan=4)
+        dialog.wait_window()
+        return getattr(self, "_arbol_creado", NodoHabilidad("Default", 5))
 
     def run_admin(self):
         self.root.deiconify()

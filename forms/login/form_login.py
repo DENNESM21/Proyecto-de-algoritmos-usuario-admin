@@ -68,21 +68,22 @@ class LoginPanel:
         with open("usuarios.txt", "r", encoding="utf-8") as archivo:
             for linea in archivo:
                 datos = linea.strip().split(",")
-                if len(datos) >= 3:
-                    email_or_name = datos[0]
-                    pwd = datos[1]
-                    rol = datos[2].lower()
-                    nombre_display = email_or_name  # puedes extraer otro campo si existe
+                if len(datos) >= 7:
+                    name = datos[0]
+                    nickname = datos[3]
+                    pwd = datos[5]
+                    rol = datos[6].lower()
+                    nombre_display = name  # puedes extraer otro campo si existe
 
                     # permitir login por nickname/email si tienes más campos adaptarlo
-                    if usuario.lower() == email_or_name.lower() and clave == pwd:
+                    if (usuario.lower() == name.lower() or usuario.lower() == nickname.lower())  and clave == pwd:
                         if rol in ("administrador", "admin"):
                             messagebox.showinfo("Bienvenido", f"¡Bienvenido al Panel Administrativo, {nombre_display}! 🛠️")
                             # abrir panel admin usando la ventana actual como parent opcional
                             CrudAdmin(parent=self.ventana)
                         else:
                             messagebox.showinfo("Bienvenido", f"¡Bienvenido al Mini Mundo Ninja, {nombre_display}! 🥷")
-                            CrudJugador(parent=self.ventana, usuario_email=email_or_name)
+                            CrudJugador(parent=self.ventana, usuario_email=name)
                         return  # éxito
 
         # Si no se encontró ninguna coincidencia
