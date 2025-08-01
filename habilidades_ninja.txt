@@ -1,0 +1,16 @@
+Naruto:Ataque rápido|9,Rasengan|9,Bombas de humo|5,#,#,RasenShuriken|8,#,Shuriken|6,#,#,#
+Sasuke:Chidori|9,Amaterasu|8,#,#,Susanoo|7,#,#
+Sakura:Puño médico|8,Impacto de palma|7,#,#,Rejuvenecimiento|6,#,#
+Kakashi:Copiador|9,Ninjutsu múltiple|8,Katana|6,#,#,#,Genjutsu leve|5,#,#
+Itachi:Genjutsu profundo|9,Tsukuyomi|10,#,#,Amaterasu|9,#,#
+Hinata:Gentle Fist|8,Byakugan|7,#,#,Puño suave|6,#,#
+Rock Lee:Taijutsu extremo|10,Barrido|8,#,#,Patada giratoria|9,#,#
+Gaara:Arena defensiva|9,Arena ofensiva|8,#,#,Tormenta de arena|7,#,#
+Shikamaru:Estrategia|9,Trampa de sombras|8,#,#,#
+Neji:Ataque rápido|8,Golpe fuerte|8,Barrido bajo|7,#,#,#,Esquiva veloz|6,#,Bloqueo alto|9,#,#
+Temari:Ataque rápido|8,Golpe fuerte|9,Barrido bajo|6,#,#,#,Esquiva veloz|5,#,Bloqueo alto|9,#,#
+Ino:Ataque rápido|6,Golpe fuerte|9,Barrido bajo|6,#,#,#,Esquiva veloz|5,#,Bloqueo alto|8,#,#
+Kiba:Ataque rápido|10,Golpe fuerte|5,Barrido bajo|9,#,#,#,Esquiva veloz|5,#,Bloqueo alto|7,#,#
+Shino:Ataque rápido|5,Golpe fuerte|8,Barrido bajo|6,#,#,#,Esquiva veloz|7,#,Bloqueo alto|5,#,#
+Tenten:Ataque rápido|8,Golpe fuerte|6,Barrido bajo|5,#,#,#,Esquiva veloz|9,#,Bloqueo alto|7,#,#
+Sai:Ataque rápido|8,Golpe fuerte|8,Barrido bajo|5,#,#,#,Esquiva veloz|10,#,Bloqueo alto|7,#,#

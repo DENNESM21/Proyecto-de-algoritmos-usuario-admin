@@ -1,0 +1,16 @@
+Naruto,9,8,9,Ninjutsu,18
+Sasuke,8,9,8,Ninjutsu,4
+Sakura,7,8,7,Taijutsu,0
+Kakashi,8,8,8,Ninjutsu,3
+Itachi,7,9,7,Genjutsu,2
+Hinata,6,8,6,Taijutsu,0
+Neji,8,8,7,Taijutsu,13
+Rock Lee,9,9,8,Taijutsu,3
+Gaara,7,6,9,Ninjutsu,2
+Temari,6,7,6,Kenjutsu,8
+Shikamaru,6,7,7,Ninjutsu,0
+Ino,5,6,5,Genjutsu,2
+Kiba,7,8,7,Taijutsu,9
+Shino,6,6,8,Ninjutsu,2
+Tenten,6,8,6,Kenjutsu,6
+Sai,7,7,6,Ninjutsu,7

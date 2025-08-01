@@ -1,0 +1,79 @@
+Naruto venció a Sasuke usando estrategia PRE (Ataque rápido/Rasengan/Bombas de humo...) con bonus aplicado.
+Tenten venció a Hinata usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con bonus aplicado.
+Gaara venció a Shikamaru usando estrategia PRE (Arena defensiva/Arena ofensiva/Tormenta de arena...) con bonus aplicado.
+Naruto venció a Sakura usando estrategia PRE (Ataque rápido/Rasengan/Bombas de humo...) con bonus aplicado.
+Neji venció a Kakashi usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con bonus aplicado.
+Temari venció a Ino usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con bonus aplicado.
+Rock Lee venció a Sasuke usando estrategia PRE (Taijutsu extremo/Barrido/Patada giratoria...) con bonus aplicado.
+Sai venció a Itachi usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con bonus aplicado.
+Kiba venció a Shino usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con bonus aplicado.
+Tenten venció a Gaara usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con bonus aplicado.
+Naruto venció a Neji usando estrategia PRE (Ataque rápido/Rasengan/Bombas de humo...) con bonus aplicado.
+Temari venció a Rock Lee usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con bonus aplicado.
+Kiba venció a Sai usando estrategia IN (Barrido bajo/Golpe fuerte/Ataque rápido...) con bonus aplicado.
+Naruto venció a Tenten usando estrategia PRE (Ataque rápido/Rasengan/Bombas de humo...) con bonus aplicado.
+Kiba venció a Temari usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con bonus aplicado.
+Naruto venció a Kiba usando estrategia PRE (Ataque rápido/Rasengan/Bombas de humo...) con bonus aplicado.
+Naruto venció a Sasuke usando estrategia PRE (Ataque rápido/Rasengan/Bombas de humo...) con aleatoriedad y bonus.
+Naruto venció a Sasuke usando estrategia PRE (Ataque rápido/Rasengan/Bombas de humo...) con aleatoriedad y bonus.
+Naruto venció a Sasuke usando estrategia PRE (Ataque rápido/Rasengan/Bombas de humo...) con aleatoriedad y bonus.
+Neji venció a Ino usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con aleatoriedad y bonus.
+Tenten venció a Sakura usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con aleatoriedad y bonus.
+Temari venció a Rock Lee usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con aleatoriedad y bonus.
+Naruto venció a Itachi usando estrategia PRE (Ataque rápido/Rasengan/Bombas de humo...) con aleatoriedad y bonus.
+Shino venció a Gaara usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con aleatoriedad y bonus.
+Sai venció a Kiba usando estrategia IN (Barrido bajo/Golpe fuerte/Ataque rápido...) con aleatoriedad y bonus.
+Sasuke venció a Hinata usando estrategia PRE (Chidori/Amaterasu/Susanoo...) con aleatoriedad y bonus.
+Kakashi venció a Shikamaru usando estrategia PRE (Copiador/Ninjutsu múltiple/Katana...) con aleatoriedad y bonus.
+Neji venció a Tenten usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con aleatoriedad y bonus.
+Naruto venció a Temari usando estrategia PRE (Ataque rápido/Rasengan/Bombas de humo...) con aleatoriedad y bonus.
+Kiba venció a Gaara usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con aleatoriedad y bonus.
+Sasuke venció a Kakashi usando estrategia POST (Amaterasu/Susanoo/Chidori...) con aleatoriedad y bonus.
+Tenten venció a Naruto usando estrategia POST (Barrido bajo/Golpe fuerte/Bloqueo alto...) con aleatoriedad y bonus.
+Kiba venció a Sasuke usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con aleatoriedad y bonus.
+Naruto venció a Kiba usando estrategia PRE (Ataque rápido/Rasengan/Bombas de humo...) con aleatoriedad y bonus.
+Sasuke venció a Sakura usando estrategia PRE (Chidori/Amaterasu/Susanoo...) con aleatoriedad y bonus.
+Neji venció a Itachi usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con aleatoriedad y bonus.
+Gaara venció a Shikamaru usando estrategia PRE (Arena defensiva/Arena ofensiva/Tormenta de arena...) con aleatoriedad y bonus.
+Naruto venció a Kiba usando estrategia PRE (Ataque rápido/Rasengan/Bombas de humo...) con aleatoriedad y bonus.
+Tenten venció a Hinata usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con aleatoriedad y bonus.
+Sai venció a Shino usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con aleatoriedad y bonus.
+Ino venció a Temari usando estrategia POST (Barrido bajo/Golpe fuerte/Bloqueo alto...) con aleatoriedad y bonus.
+Kakashi venció a Rock Lee usando estrategia POST (Katana/Ninjutsu múltiple/Genjutsu leve...) con aleatoriedad y bonus.
+Neji venció a Sasuke usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con aleatoriedad y bonus.
+Naruto venció a Gaara usando estrategia PRE (Ataque rápido/Rasengan/Bombas de humo...) con aleatoriedad y bonus.
+Sai venció a Tenten usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con aleatoriedad y bonus.
+Temari venció a Kakashi usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con aleatoriedad y bonus.
+Neji venció a Naruto usando estrategia POST (Barrido bajo/Golpe fuerte/Bloqueo alto...) con aleatoriedad y bonus.
+Temari venció a Tenten usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con aleatoriedad y bonus.
+Temari venció a Naruto usando estrategia POST (Barrido bajo/Golpe fuerte/Bloqueo alto...) con aleatoriedad y bonus.
+Temari venció a Shino usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con aleatoriedad y bonus.
+Naruto venció a Rock Lee usando estrategia PRE (Ataque rápido/Rasengan/Bombas de humo...) con aleatoriedad y bonus.
+Itachi venció a Gaara usando estrategia PRE (Genjutsu profundo/Tsukuyomi/Amaterasu...) con aleatoriedad y bonus.
+Ino venció a Tenten usando estrategia POST (Barrido bajo/Golpe fuerte/Bloqueo alto...) con aleatoriedad y bonus.
+Sasuke venció a Shikamaru usando estrategia PRE (Chidori/Amaterasu/Susanoo...) con aleatoriedad y bonus.
+Kakashi venció a Sai usando estrategia POST (Katana/Ninjutsu múltiple/Genjutsu leve...) con aleatoriedad y bonus.
+Kiba venció a Hinata usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con aleatoriedad y bonus.
+Neji venció a Sakura usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con aleatoriedad y bonus.
+Naruto venció a Temari usando estrategia PRE (Ataque rápido/Rasengan/Bombas de humo...) con aleatoriedad y bonus.
+Tenten venció a Gaara usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con aleatoriedad y bonus.
+Sai venció a Sasuke usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con aleatoriedad y bonus.
+Neji venció a Kiba usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con aleatoriedad y bonus.
+Naruto venció a Tenten usando estrategia PRE (Ataque rápido/Rasengan/Bombas de humo...) con aleatoriedad y bonus.
+Neji venció a Sai usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con aleatoriedad y bonus.
+Neji venció a Naruto usando estrategia POST (Barrido bajo/Golpe fuerte/Bloqueo alto...) con aleatoriedad y bonus.
+Shino venció a Shikamaru usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con aleatoriedad y bonus.
+Kiba venció a Ino usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con aleatoriedad y bonus.
+Naruto venció a Kakashi usando estrategia PRE (Ataque rápido/Rasengan/Bombas de humo...) con aleatoriedad y bonus.
+Itachi venció a Tenten usando estrategia POST (Tsukuyomi/Amaterasu/Genjutsu profundo...) con aleatoriedad y bonus.
+Neji venció a Hinata usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con aleatoriedad y bonus.
+Sai venció a Gaara usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con aleatoriedad y bonus.
+Temari venció a Sasuke usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con aleatoriedad y bonus.
+Rock Lee venció a Sakura usando estrategia PRE (Taijutsu extremo/Barrido/Patada giratoria...) con aleatoriedad y bonus.
+Kiba venció a Shino usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con aleatoriedad y bonus.
+Naruto venció a Tenten usando estrategia PRE (Ataque rápido/Rasengan/Bombas de humo...) con aleatoriedad y bonus.
+Sai venció a Neji usando estrategia POST (Barrido bajo/Golpe fuerte/Bloqueo alto...) con aleatoriedad y bonus.
+Rock Lee venció a Temari usando estrategia POST (Barrido/Patada giratoria/Taijutsu extremo...) con aleatoriedad y bonus.
+Kiba venció a Naruto usando estrategia POST (Barrido bajo/Golpe fuerte/Bloqueo alto...) con aleatoriedad y bonus.
+Neji venció a Temari usando estrategia PRE (Ataque rápido/Golpe fuerte/Barrido bajo...) con aleatoriedad y bonus.
+Neji venció a Naruto usando estrategia POST (Barrido bajo/Golpe fuerte/Bloqueo alto...) con aleatoriedad y bonus.
